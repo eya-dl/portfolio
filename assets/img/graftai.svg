@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Rein, jauge de risque et facteurs explicatifs pour l'aide à la décision médicale">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBEAF1"/><stop offset="1" stop-color="#EBDDF6"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#4E2878" flood-opacity=".18"/></filter></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<circle cx="700" cy="70" r="150" fill="#FFFFFF" opacity=".35"/><circle cx="90" cy="450" r="120" fill="#FFFFFF" opacity=".3"/>
+
+<rect x="90" y="110" width="300" height="290" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<path d="M255 160 c-65 -10 -100 40 -92 100 c8 62 52 98 92 84 c22 -8 22 -34 12 -50 c-12 -20 -6 -44 18 -52 c26 -10 40 -36 28 -60 c-12 -26 -34 -26 -58 -22z" fill="#B8507A"/>
+<path d="M300 205 c-10 -34 6 -50 30 -52" stroke="#4E2878" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M285 262 c20 4 34 18 38 38" stroke="#CBB2E6" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M110 372 h50 l16 -34 l26 58 l20 -40 h60" stroke="#6E3FA0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".0"/>
+<rect x="420" y="110" width="290" height="140" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="445" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#221A30" text-anchor="start">Risque de rejet</text>
+<path d="M475 238 a80 80 0 0 1 160 0" stroke="#EFE8F6" stroke-width="20" fill="none" stroke-linecap="round"/>
+<path d="M475 238 A80 80 0 0 1 521 166" stroke="#2F8F83" stroke-width="20" fill="none" stroke-linecap="round"/>
+<line x1="555" y1="238" x2="528" y2="184" stroke="#221A30" stroke-width="5" stroke-linecap="round"/><circle cx="555" cy="238" r="9" fill="#221A30"/>
+<rect x="420" y="270" width="290" height="130" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="445" y="303" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#221A30" text-anchor="start">Facteurs qui pèsent</text>
+<rect x="445" y="318" width="150" height="14" rx="7" fill="#B8507A"/><rect x="445" y="342" width="105" height="14" rx="7" fill="#6E3FA0"/><rect x="445" y="366" width="70" height="14" rx="7" fill="#CBB2E6"/>
+<rect x="105" y="125" width="70" height="26" rx="13" fill="#FFFFFF"/><path d="M130 138 h20 M140 128 v20" stroke="#B8507A" stroke-width="5" stroke-linecap="round"/>
+<text x="400" y="455" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#4E2878" text-anchor="middle">Aider les néphrologues à comprendre le risque, patient par patient</text>
+
+</svg>

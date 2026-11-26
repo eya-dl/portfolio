@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Pages de documentation transformées en graphe de connaissances">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFE8F6"/><stop offset="1" stop-color="#DCEBEA"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#4E2878" flood-opacity=".18"/></filter></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<circle cx="700" cy="70" r="150" fill="#FFFFFF" opacity=".35"/><circle cx="90" cy="450" r="120" fill="#FFFFFF" opacity=".3"/>
+
+<rect x="80" y="120" width="170" height="260" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<rect x="105" y="145" width="120" height="16" rx="8" fill="#6E3FA0"/>
+<rect x="105" y="175" width="100" height="10" rx="5" fill="#EFE8F6"/><rect x="105" y="195" width="120" height="10" rx="5" fill="#EFE8F6"/><rect x="105" y="215" width="80" height="10" rx="5" fill="#EFE8F6"/>
+<rect x="105" y="250" width="120" height="16" rx="8" fill="#B8507A"/>
+<rect x="105" y="280" width="110" height="10" rx="5" fill="#EFE8F6"/><rect x="105" y="300" width="120" height="10" rx="5" fill="#EFE8F6"/><rect x="105" y="320" width="90" height="10" rx="5" fill="#EFE8F6"/>
+<text x="165" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#221A30" text-anchor="middle">Documentation</text>
+<path d="M255 250 h70" stroke="#6E3FA0" stroke-width="5" stroke-linecap="round"/><polygon points="332,250 312,238 312,262" fill="#6E3FA0"/>
+<g stroke="#CBB2E6" stroke-width="4"><line x1="440" y1="170" x2="540" y2="250"/><line x1="440" y1="330" x2="540" y2="250"/><line x1="440" y1="170" x2="440" y2="330"/><line x1="540" y1="250" x2="660" y2="190"/><line x1="540" y1="250" x2="660" y2="320"/><line x1="440" y1="170" x2="360" y2="250"/><line x1="440" y1="330" x2="360" y2="250"/></g>
+<circle cx="440" cy="170" r="30" fill="#6E3FA0"/><circle cx="440" cy="330" r="30" fill="#B8507A"/><circle cx="360" cy="250" r="24" fill="#CBB2E6"/><circle cx="540" cy="250" r="36" fill="#4E2878"/><circle cx="660" cy="190" r="26" fill="#2F8F83"/><circle cx="660" cy="320" r="26" fill="#E0A030"/>
+<text x="540" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">&lt;/&gt;</text>
+<text x="400" y="455" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#4E2878" text-anchor="middle">De la documentation au plan d'architecture agentique</text>
+
+</svg>

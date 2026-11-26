@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Groupe de clients, jauge de risque de départ et coût d'une offre de rétention">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBEAF1"/><stop offset="1" stop-color="#EFE8F6"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#4E2878" flood-opacity=".18"/></filter></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<circle cx="700" cy="70" r="150" fill="#FFFFFF" opacity=".35"/><circle cx="90" cy="450" r="120" fill="#FFFFFF" opacity=".3"/>
+
+<rect x="90" y="110" width="330" height="250" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<circle cx="160" cy="185" r="22" fill="#6E3FA0"/><path d="M126 263 a34 40 0 0 1 68 0z" fill="#6E3FA0"/><circle cx="240" cy="185" r="22" fill="#4E2878"/><path d="M206 263 a34 40 0 0 1 68 0z" fill="#4E2878"/><circle cx="320" cy="185" r="22" fill="#CBB2E6"/><path d="M286 263 a34 40 0 0 1 68 0z" fill="#CBB2E6"/>
+<path d="M120 300 h60 M205 300 h60 M290 300 h60" stroke="#EFE8F6" stroke-width="12" stroke-linecap="round"/>
+<text x="255" y="337" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#221A30" text-anchor="middle">Clients abonnés</text>
+<rect x="450" y="110" width="260" height="130" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="475" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#221A30" text-anchor="start">Risque de départ</text>
+<rect x="475" y="165" width="210" height="18" rx="9" fill="#EFE8F6"/><rect x="475" y="165" width="140" height="18" rx="9" fill="#B8507A"/>
+<text x="475" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#B8507A" text-anchor="start">67 % · à contacter</text>
+<rect x="450" y="260" width="260" height="100" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<path d="M480 345 q35 -30 70 -10 t70 -10" stroke="#2F8F83" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="480" y="293" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#221A30" text-anchor="start">Coût d'une offre de rétention</text>
+<circle cx="610" cy="300" r="26" fill="#E0A030" opacity="0"/>
+<path d="M400 410 a60 60 0 0 1 -100 20" stroke="#B8507A" stroke-width="0" fill="none"/>
+<path d="M430 395 h-110" stroke="#B8507A" stroke-width="6" stroke-linecap="round"/><polygon points="305,395 328,382 328,408" fill="#B8507A"/>
+<text x="330" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#B8507A" text-anchor="start">→ agir avant le départ</text>
+<text x="400" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#4E2878" text-anchor="middle">Retenir les bons clients au bon coût</text>
+
+</svg>

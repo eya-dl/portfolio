@@ -195,7 +195,7 @@ main > section {
   border: 1px solid var(--line);
   background: var(--white);
 }
-.shot img { width: 100%; }
+.shot img { display: block; width: 100%; height: auto; }
 .context { margin: 0 0 .5rem; font-size: var(--step--1); font-weight: 600; color: var(--rose); }
 .feature h3 { font-size: var(--step-2); margin-bottom: .9rem; }
 .feature .body > p { margin: 0 0 1rem; max-width: 36rem; }
@@ -206,12 +206,6 @@ main > section {
 .links { margin: 0; }
 .links a { font-weight: 600; }
 
-.shot-metrics { padding: 2rem 1.8rem; background: var(--mist); border: none; }
-.bar { position: relative; display: flex; justify-content: space-between; align-items: center; margin-bottom: .8rem; padding: .7rem .9rem; border-radius: 8px; background: var(--white); overflow: hidden; z-index: 0; }
-.bar::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--v) * 100%); background: linear-gradient(90deg, #D9C7EC, #CBB2E6); z-index: -1; }
-.bar span { font-weight: 500; }
-.bar b { font-family: var(--display); font-size: 1.1rem; }
-.shot-metrics p { margin: 1rem 0 0; font-size: var(--step--1); color: var(--ink-soft); }
 
 .more-title { margin: 3rem 0 1.5rem; font-size: var(--step-2); }
 .more {
@@ -227,12 +221,11 @@ main > section {
   border-radius: 14px;
   background: var(--white);
 }
-.card img { border-radius: 8px; margin-bottom: 1rem; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--line); }
+.card img { border-radius: 8px; margin-bottom: 1rem; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--line); }
 .card h4 { margin-bottom: .5rem; }
 .card p { margin: 0 0 .7rem; font-size: .97rem; }
 .card .stack { margin-top: .2rem; }
 .card a { font-weight: 600; font-size: var(--step--1); }
-.tag { font-family: var(--body); font-size: .72rem; font-weight: 600; color: var(--rose); background: #F7E6EE; padding: .15rem .5rem; border-radius: 6px; vertical-align: middle; margin-left: .3rem; }
 [hidden] { display: none !important; }
 .empty { color: var(--ink-soft); }
 

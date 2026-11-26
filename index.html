@@ -7,7 +7,7 @@
   <meta name="description" content="Eya Dhambri, élève ingénieure en dernière année à l'ENSI. Systèmes RAG, agents LLM, machine learning explicable. Recherche un stage PFE à partir de février 2027.">
   <meta property="og:title" content="Eya Dhambri — Élève ingénieure en IA">
   <meta property="og:description" content="RAG, agents LLM, machine learning explicable. Stage PFE à partir de février 2027.">
-  <meta property="og:image" content="assets/img/bct.webp">
+  <meta property="og:image" content="assets/img/og.png">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%237B4BA6'/><text x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='white'>ED</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,7 +80,7 @@
       </div>
 
       <article class="feature" data-tags="genai">
-        <a class="shot" href="assets/img/bct.webp"><img src="assets/img/bct.webp" alt="Architecture en couches de l'assistant RAG BCT : interface Streamlit, graphe d'agents LangGraph, retrieval hybride, ChromaDB" width="1400" height="1145"></a>
+        <div class="shot"><img src="assets/img/bct.svg" alt="Banque centrale et document réglementaire validé : chaque réponse cite sa source" width="800" height="500"></div>
         <div class="body">
           <p class="context">Stage · Banque Centrale de Tunisie · juin – juillet 2026</p>
           <h3>Assistant réglementaire RAG multi-agents</h3>
@@ -97,7 +97,7 @@
       </article>
 
       <article class="feature reverse" data-tags="ml">
-        <a class="shot" href="assets/img/graftai.webp"><img loading="lazy" src="assets/img/graftai.webp" alt="Application GraftAI : jauge de risque de rejet et contributions SHAP des facteurs" width="1400" height="875"></a>
+        <div class="shot"><img loading="lazy" src="assets/img/graftai.svg" alt="Rein, jauge de risque de rejet et facteurs explicatifs pour aider les néphrologues" width="800" height="500"></div>
         <div class="body">
           <p class="context">Laboratoire RIADI &amp; Hôpital Charles Nicolle · janvier – mai 2026</p>
           <h3>GraftAI — IA explicable pour la transplantation rénale</h3>
@@ -113,12 +113,7 @@
       </article>
 
       <article class="feature" data-tags="ml data">
-        <div class="shot shot-metrics" aria-hidden="true">
-          <div class="bar" style="--v:.917"><span>XGBoost</span><b>0,917</b></div>
-          <div class="bar" style="--v:.870"><span>Random Forest</span><b>0,870</b></div>
-          <div class="bar" style="--v:.690"><span>Régression logistique</span><b>0,690</b></div>
-          <p>PR-AUC sur une période future (découpage temporel)</p>
-        </div>
+        <div class="shot"><img loading="lazy" src="assets/img/fraud.svg" alt="Téléphone avec une transaction suspecte signalée et bouclier de protection" width="800" height="500"></div>
         <div class="body">
           <p class="context">Projet personnel · octobre 2026</p>
           <h3>Détection de fraude sur paiements mobiles</h3>
@@ -136,49 +131,55 @@
       <h3 class="more-title">Autres projets</h3>
       <div class="more">
         <article class="card" data-tags="data">
-          <img loading="lazy" src="assets/img/flowguard.webp" alt="Courbes ROC de l'autoencodeur FlowGuard et des modèles de référence" width="975" height="750">
-          <h4>FlowGuard <span class="tag">projet d'équipe</span></h4>
-          <p>Détection d'intrusions réseau en temps réel. J'ai construit le producteur Kafka et le job Spark Structured Streaming qui note chaque flux avec un autoencodeur ONNX (ROC-AUC 0,92) et écrit les alertes dans Cassandra.</p>
+          <img loading="lazy" src="assets/img/flowguard.svg" alt="Réseau de machines surveillé, serveur d'alertes et bouclier de sécurité" width="800" height="500">
+          <h4>FlowGuard</h4>
+          <p>Détection d'intrusions réseau en temps réel : un producteur Kafka rejoue les flux, un job Spark Structured Streaming note chacun avec un autoencodeur ONNX (ROC-AUC 0,92) et écrit les alertes dans Cassandra, suivies dans Grafana.</p>
           <p class="stack">Kafka · Spark · ONNX · Cassandra · Grafana · Docker</p>
           <a href="https://github.com/eya-dl/FlowGuard">GitHub</a>
         </article>
         <article class="card" data-tags="ml web">
-          <img loading="lazy" src="assets/img/telchurn.webp" alt="Tableau de bord Telco Churn : métriques et matrice de confusion" width="1400" height="875">
+          <img loading="lazy" src="assets/img/telchurn.svg" alt="Clients abonnés, risque de départ et coût d'une offre de rétention" width="800" height="500">
           <h4>Telco Churn</h4>
           <p>API de prédiction du churn et tableau de bord de 7 pages : performance, choix du seuil selon le coût métier, explications SHAP et LIME, comparaison des modèles.</p>
           <p class="stack">FastAPI · Streamlit · XGBoost · SHAP · Docker</p>
           <a href="https://github.com/eya-dl/Tel_Churn">GitHub</a>
         </article>
         <article class="card" data-tags="genai">
-          <h4>DevDoc AI <span class="tag">projet d'équipe</span></h4>
-          <p>Copilote GraphRAG multi-agents pour concevoir des architectures agentiques à partir de la documentation officielle des frameworks. Je suis responsable du graphe de connaissances Neo4j et de la recherche dans le graphe.</p>
+          <img loading="lazy" src="assets/img/devdoc.svg" alt="Pages de documentation transformées en graphe de connaissances" width="800" height="500">
+          <h4>DevDoc AI</h4>
+          <p>Copilote GraphRAG multi-agents qui aide à concevoir des architectures agentiques à partir de la documentation officielle des frameworks : graphe de connaissances Neo4j, recherche dans le graphe et orchestration d'agents avec LangGraph.</p>
           <p class="stack">LangGraph · Neo4j · FAISS · FastAPI · React</p>
           <a href="https://github.com/eya-dl/DevDoc-AI">GitHub</a>
         </article>
         <article class="card" data-tags="ml web">
+          <img loading="lazy" src="assets/img/itinera.svg" alt="Carte avec itinéraire en pointillés, étapes de la journée et budget du voyage" width="800" height="500">
           <h4>Itinera</h4>
-          <p>Recommandation de lieux et planification d'itinéraires selon les intérêts, le budget et la durée, avec une explication pour chaque suggestion.</p>
+          <p>Recommandation de lieux et planification d'itinéraires jour par jour selon les intérêts, le budget et la durée, sur 437 lieux de cinq villes indonésiennes. Le score est transparent et chaque suggestion s'accompagne de son explication.</p>
           <p class="stack">Angular · Spring Boot · FastAPI · pandas · Docker</p>
           <a href="https://github.com/eya-dl/Itinera_project">GitHub</a>
         </article>
         <article class="card" data-tags="ml web">
+          <img loading="lazy" src="assets/img/pepperleaf.svg" alt="Feuille de poivron analysée depuis un téléphone avec un diagnostic de maladie" width="800" height="500">
           <h4>PepperLeaf AI</h4>
           <p>Diagnostic des maladies des feuilles de poivron à partir d'une photo : CNN servi par TensorFlow Serving, API FastAPI, interface React, images Docker publiées par GitHub Actions.</p>
           <p class="stack">TensorFlow · FastAPI · React · Docker · GitHub Actions</p>
           <a href="https://github.com/eya-dl/pepperleaf-ai">GitHub</a>
         </article>
         <article class="card" data-tags="ml">
+          <img loading="lazy" src="assets/img/bankpulse.svg" alt="Groupes de clients bancaires et agence, avec une offre adaptée à chaque segment" width="800" height="500">
           <h4>BankPulse</h4>
           <p>Segmentation de la clientèle bancaire (K-Means, CAH, DBSCAN après ACP), profilage des segments et application web pour les explorer.</p>
           <p class="stack">scikit-learn · Angular · Spring Boot</p>
         </article>
         <article class="card" data-tags="web data">
+          <img loading="lazy" src="assets/img/datashield.svg" alt="Tableau de données masquées et cadenas pour le contrôle d'accès" width="800" height="500">
           <h4>DataShield</h4>
           <p>Stage RIADI, été 2025. Anonymisation de jeux de données (9 techniques) et contrôle d'accès par profil avec des politiques XACML.</p>
           <p class="stack">Flask · React · PostgreSQL · MongoDB</p>
           <a href="https://github.com/eya-dl/data-anonymization-app">GitHub</a>
         </article>
         <article class="card" data-tags="data">
+          <img loading="lazy" src="assets/img/bi-etl.svg" alt="Bases de données transformées en tableau de bord d'indicateurs" width="800" height="500">
           <h4>Business Intelligence &amp; ETL</h4>
           <p>Pipelines décisionnels : extraction, transformation et chargement multi-sources avec SSIS et SQL Server, puis tableaux de bord Power BI pour suivre les indicateurs clés.</p>
           <p class="stack">SQL Server · SSIS · Power BI · DAX</p>
@@ -195,7 +196,7 @@
           <h3>Expériences</h3>
           <ol class="timeline">
             <li><time>juin – juillet 2026</time><strong>Stage — Banque Centrale de Tunisie</strong><span>Assistant réglementaire RAG et multi-agents sur la réglementation des changes.</span></li>
-            <li><time>janvier – mai 2026</time><strong>Laboratoire RIADI &amp; Hôpital Charles Nicolle</strong><span>GraftAI : modèle de risque et IA explicable pour la transplantation rénale, en équipe Agile.</span></li>
+            <li><time>janvier – mai 2026</time><strong>Laboratoire RIADI &amp; Hôpital Charles Nicolle</strong><span>GraftAI : modèle de risque et IA explicable pour la transplantation rénale,.</span></li>
             <li><time>juillet – août 2025</time><strong>Stage — Laboratoire RIADI</strong><span>Application web d'anonymisation de données avec tableau de bord administrateur.</span></li>
           </ol>
         </div>

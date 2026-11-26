@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Bases de données transformées en tableau de bord d'indicateurs">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFE8F6"/><stop offset="1" stop-color="#E2EFEE"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#4E2878" flood-opacity=".18"/></filter></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<circle cx="700" cy="70" r="150" fill="#FFFFFF" opacity=".35"/><circle cx="90" cy="450" r="120" fill="#FFFFFF" opacity=".3"/>
+
+<g filter="url(#sh)"><path d="M90 150 v120 c0 22 55 34 100 34 s100 -12 100 -34 v-120z" fill="#6E3FA0"/><ellipse cx="190" cy="150" rx="100" ry="30" fill="#CBB2E6"/>
+<path d="M90 190 c0 22 55 34 100 34 s100 -12 100 -34" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".6"/><path d="M90 230 c0 22 55 34 100 34 s100 -12 100 -34" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".6"/></g>
+<text x="190" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#221A30" text-anchor="middle">Sources</text>
+<path d="M305 215 h60" stroke="#6E3FA0" stroke-width="5" stroke-linecap="round"/><polygon points="372,215 352,203 352,227" fill="#6E3FA0"/>
+<path d="M360 150 h60 l-14 38 v50 l-30 14 v-64z" fill="#B8507A" transform="translate(-4 0)" opacity="0"/>
+<polygon points="330,120 430,120 395,185 395,260 365,275 365,185" fill="#B8507A" transform="translate(0 0)" opacity="0"/>
+<rect x="460" y="100" width="270" height="290" rx="16" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="485" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#221A30" text-anchor="start">Tableau de bord</text>
+<rect x="490" y="270" width="26" height="60" rx="5" fill="#CBB2E6"/><rect x="528" y="230" width="26" height="100" rx="5" fill="#6E3FA0"/><rect x="566" y="250" width="26" height="80" rx="5" fill="#CBB2E6"/><rect x="604" y="190" width="26" height="140" rx="5" fill="#4E2878"/><rect x="642" y="210" width="26" height="120" rx="5" fill="#B8507A"/>
+<path d="M490 168 L540 150 L590 160 L640 130 L690 140" stroke="#2F8F83" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="485" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#221A30" text-anchor="start">Chiffre d'affaires · marge · retards</text>
+<g transform="translate(350 300)"><rect width="70" height="48" rx="10" fill="#FFFFFF" filter="url(#sh)"/><text x="35" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#4E2878" text-anchor="middle">ETL</text></g>
+<text x="400" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#4E2878" text-anchor="middle">Des indicateurs fiables pour décider plus vite</text>
+
+</svg>
